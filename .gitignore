@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.locks/
+*.log
+
+# Config with secrets
+swarm.config.local.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
